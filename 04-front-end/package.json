@@ -17,7 +17,7 @@
     "axios": "^1.22.0",
     "babel-plugin-macros": "^3.1.0",
     "bootstrap": "^5.3.9",
-    "framer-motion": "^15.0.1",
+    "framer-motion": "^15.0.2",
     "node-sass": "^9.0.0",
     "path-browserify": "^1.0.1",
     "react": "^19.3.1",
